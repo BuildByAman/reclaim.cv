@@ -1,0 +1,26 @@
+# Reclaim
+
+> Reclaim is an Android focus app for students who want to set aside time for studying without distractions.
+
+## Resources
+
+- [Payment Policy](https://reclaim.cv/payment-policy)
+
+- [Reclaim](https://reclaim.cv/)
+- [Android app](https://play.google.com/store/apps/details?id=ai.reclaim)
+- [Contact Reclaim](https://reclaim.cv/contact)
+- [Privacy Policy](https://reclaim.cv/privacy)
+- [Terms of Use](https://reclaim.cv/terms)
+- [Cookie Policy](https://reclaim.cv/cookies)
+- [Refunds and cancellations](https://reclaim.cv/refunds)
+- [Data deletion](https://reclaim.cv/delete-data)
+- [Disclaimer](https://reclaim.cv/disclaimer)
+
+## Feature previews
+
+- [Strict Mode](https://reclaim.cv/#strict-mode)
+- [YouTube Study Mode](https://reclaim.cv/#youtube)
+- [Website Blocking](https://reclaim.cv/#websites)
+- [Pomodoro](https://reclaim.cv/#pomodoro)
+- [Focus Groups](https://reclaim.cv/#groups)
+- [Themes & Music](https://reclaim.cv/#music)
