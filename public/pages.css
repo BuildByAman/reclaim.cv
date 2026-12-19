@@ -1,0 +1,90 @@
+@font-face {
+  font-family: DM;
+  src: url(/dm.woff2);
+  font-display: swap;
+}
+body {
+  margin: 0;
+  color: white;
+  background:
+    linear-gradient(#080a09aa, #080a09 420px),
+    url(/night.webp) center top/auto 420px no-repeat,
+    #080a09;
+  font:
+    17px/1.65 DM,
+    sans-serif;
+}
+nav,
+main,
+footer {
+  width: min(88%, 740px);
+  margin: auto;
+}
+nav,
+nav a,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+nav {
+  padding: 24px 0;
+  justify-content: space-between;
+}
+nav a:first-child {
+  font-weight: 800;
+  font-size: 25px;
+  color: white;
+  letter-spacing: -1px;
+}
+main {
+  padding: 65px 0;
+}
+h1 {
+  font-size: clamp(38px, 7vw, 70px);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+  margin: 16px 0 28px;
+}
+p {
+  color: #ced3cb;
+  overflow-wrap: anywhere;
+}
+h2 {
+  margin: 38px 0 6px;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+}
+a,
+strong {
+  color: #bcff42;
+  text-underline-offset: 4px;
+}
+nav a,
+.cta {
+  text-decoration: none;
+}
+.cta {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 32px;
+  background: #bcff42;
+  color: #111;
+  font-weight: 700;
+}
+main > .cta {
+  margin-top: 24px;
+}
+footer {
+  flex-wrap: wrap;
+  border-top: 1px solid #444;
+  padding: 34px 0;
+  gap: 12px 22px;
+}
+footer a {
+  color: #d3d9ce;
+  font-size: 15px;
+}
+a:hover {
+  opacity: 0.8;
+}

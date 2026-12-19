@@ -1,13 +1,29 @@
 # Reclaim
 
-Source for [reclaim.cv](https://reclaim.cv), the landing page for Reclaim on Android.
+Static Android app landing page for [reclaim.cv](https://reclaim.cv). The deployable site is in `public/`. No backend or environment variables are required.
 
-## Local preview
+## Cloudflare Pages
 
-Run `python3 -m http.server 8000` from this folder and visit http://localhost:8000/. No build step is required. The basic Python server serves legal pages with their .html extensions.
+Connect the GitHub repository to Pages. Select branch `main`, framework preset **None**, root directory **/** and output directory **public**. Leave the build command empty. The files are ready to serve directly.
 
-## Hosting
+## Cloudflare Workers Static Assets
 
-Serve this folder at the domain root. Enable extensionless HTML routes such as /privacy and use 404.html for missing pages. The canonical URLs and sitemap point to https://reclaim.cv/.
+Use this as an alternative to Pages. Connect the repo to Workers Builds with build command `npm run build` and deploy command `npx wrangler deploy`. The Worker name is `reclaim-cv`. The root Wrangler config serves public files with extensionless routes and the custom 404 page.
 
-LICENSE.md contains the license for the bundled Motion library.
+For local development use Node.js 22.12+ or 24 and run:
+
+```sh
+npm ci
+npm run check
+npm run dev
+```
+
+To publish manually to Workers, run `npx wrangler login` and then `npm run deploy` from the repository root.
+
+## Domain cutover
+
+Verify the generated Cloudflare URL first. Check the homepage, /privacy, /contact, /sitemap.xml and a missing path. Attach reclaim.cv and www.reclaim.cv through the selected project's custom domain settings. Replace conflicting web records during cutover. Keep email records intact. Verify HTTPS before retiring the previous host.
+
+## Maintenance
+
+Edit HTML and CSS in public. Run `npm test` to check local references. Motion and DM Sans are served locally with their respective licenses. Keep the canonical URLs, sharing metadata and sitemap in sync.
