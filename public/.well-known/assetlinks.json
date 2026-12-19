@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ai.reclaim",
+      "sha256_cert_fingerprints": [
+        "DD:07:8C:64:96:9D:F5:CF:E7:DA:18:5E:39:5B:CF:91:C2:88:79:1B:90:A7:41:E2:F7:FC:B5:F4:2F:38:E4:AF"
+      ]
+    }
+  }
+]
