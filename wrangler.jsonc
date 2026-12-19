@@ -1,10 +1,16 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "reclaim-cv",
+  "main": "index.mjs",
   "compatibility_date": "2026-01-01",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "html_handling": "drop-trailing-slash",
-    "not_found_handling": "404-page",
+    "not_found_handling": "404-page"
   },
+  "routes": [
+    { "pattern": "reclaim.cv", "custom_domain": true },
+    { "pattern": "join.reclaim.cv", "custom_domain": true }
+  ]
 }
