@@ -15,6 +15,10 @@ function renderInviteHtml(groupId) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Join Focus Group on Reclaim</title>
+  <meta property="og:title" content="Join me on Reclaim Focus Groups">
+  <meta property="og:description" content="Study together, stay accountable, and block distractions with Reclaim.">
+  <meta property="og:image" content="https://reclaim.cv/og-reclaim.jpg">
+  <meta property="og:type" content="website">
   <style>
     body {
       margin: 0;
