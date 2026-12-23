@@ -386,3 +386,106 @@ footer p {
     padding: 70px 0 120px;
   }
 }
+
+footer .featured {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  padding: 32px 0 0;
+  border-top: 1px solid #ffffff21;
+  text-align: center;
+}
+.featured strong {
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+.featured input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.featured label {
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+  width: 32px;
+  height: 32px;
+  margin-left: 8px;
+  border: 1px solid #ffffff38;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #bcff42;
+}
+.featured label::before {
+  content: "";
+  height: 11px;
+  width: 4px;
+  border-inline: 3px solid;
+}
+.featured input:checked + label::before {
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-left: 10px solid currentColor;
+  margin-left: 7px;
+}
+.featured input:focus-visible + label {
+  outline: 2px solid white;
+}
+.featured .badge-window {
+  display: block;
+  max-width: 648px;
+  overflow: hidden;
+  margin: 18px auto 0;
+  padding-block: 5px;
+}
+.featured .badge-track,
+.featured .badge-set {
+  display: flex;
+  width: max-content;
+  gap: 0;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+.featured .badge-set a {
+  display: block;
+  margin-inline: 12px;
+}
+.featured img {
+  display: block;
+  max-width: none;
+}
+@keyframes badge-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.featured .badge-track {
+  animation: badge-scroll 24s linear infinite;
+}
+.featured input:checked ~ .badge-window .badge-track,
+.badge-window:hover .badge-track {
+  animation-play-state: paused;
+}
+.featured .badge-window:has(a:focus-visible),
+.featured input:checked ~ .badge-window {
+  overflow-x: auto;
+}
+.featured .badge-window:has(a:focus-visible) .badge-track {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .featured .badge-track {
+    animation: none;
+  }
+  .featured .badge-window {
+    overflow-x: auto;
+  }
+  .featured .badge-set[aria-hidden],
+  .featured input,
+  .featured label {
+    display: none;
+  }
+}
