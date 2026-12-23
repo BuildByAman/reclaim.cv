@@ -489,3 +489,8 @@ footer .featured {
     display: none;
   }
 }
+.featured img[alt="Featured on tools.cafe"] {
+  color: white;
+  font: 600 15px/48px DM, sans-serif;
+  white-space: nowrap;
+}
